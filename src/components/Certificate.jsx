@@ -110,9 +110,9 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
             <img
               src="/signature.png"
               alt="Signature"
-              className="w-48 mb-0 transform -rotate-6" // Reduced mb-4 to mb-0
+              className="w-48 mb-0 transform -rotate-6"
               style={{
-                filter: "contrast(1.2)", // Ensure it looks sharp
+                filter: "contrast(1.2)",
               }}
             />
             <div
