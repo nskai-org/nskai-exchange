@@ -8,15 +8,15 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
       <div
         ref={ref}
         id="certificate-node"
-        className="relative mx-auto shadow-2xl overflow-hidden flex flex-col p-16 select-none"
+        className="relative mx-auto shadow-2xl overflow-hidden flex flex-col select-none"
         style={{
           width: "1123px",
           height: "794px",
           backgroundColor: "#ffffff",
           color: "#000000",
-          // Subtle paper texture gradient
-          background:
+          backgroundImage:
             "radial-gradient(circle at 30% 30%, #ffffff 0%, #f3f4f6 100%)",
+          padding: "64px 64px 120px 64px", // Increased bottom padding to 120px (approx 30mm)
           // Force standard font families as well
           fontFamily: "Montserrat, sans-serif",
         }}
@@ -53,7 +53,7 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
         </div>
 
         {/* Main Title Content */}
-        <div className="relative z-10 mt-16 font-montserrat">
+        <div className="relative z-10 mt-8 font-montserrat">
           <h1
             className="text-8xl font-black uppercase tracking-wide leading-tight"
             style={{ color: "#111827" }}
@@ -107,15 +107,14 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
         {/* Footer / Signature */}
         <div className="relative z-10 mt-auto flex items-end">
           <div className="flex flex-col">
-            <div
-              className="font-pinyon text-6xl mb-2 transform -rotate-12 translate-x-4"
+            <img
+              src="/signature.png"
+              alt="Signature"
+              className="w-48 mb-0 transform -rotate-6" // Reduced mb-4 to mb-0
               style={{
-                color: "#1F2937",
-                fontFamily: '"Pinyon Script", cursive',
+                filter: "contrast(1.2)", // Ensure it looks sharp
               }}
-            >
-              Ifeanyi
-            </div>
+            />
             <div
               className="h-0.5 w-64 mb-2"
               style={{ backgroundColor: "#1F2937" }}
