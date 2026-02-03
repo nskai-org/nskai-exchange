@@ -5,10 +5,6 @@ import { RedGlobe } from "./RedGlobe";
 export const Certificate = forwardRef(({ learnerName }, ref) => {
   return (
     <div className="w-full overflow-hidden">
-      {/* 
-        A4 Landscape Ratio: 297mm x 210mm = 1.414 
-        NOTE: Replaced Tailwind colors with HEX for html2canvas compatibility (Tailwind 4 uses oklch which html2canvas fail on)
-      */}
       <div
         ref={ref}
         id="certificate-node"
@@ -51,7 +47,6 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
             </div>
           </div>
 
-          {/* Gold Seal Positioned Absolutely top right typically, but flex works too */}
           <div className="absolute -top-6 -right-6 w-48 h-60">
             <GoldSeal />
           </div>
@@ -112,7 +107,6 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
         {/* Footer / Signature */}
         <div className="relative z-10 mt-auto flex items-end">
           <div className="flex flex-col">
-            {/* Signature Fake */}
             <div
               className="font-pinyon text-6xl mb-2 transform -rotate-12 translate-x-4"
               style={{
@@ -133,7 +127,6 @@ export const Certificate = forwardRef(({ learnerName }, ref) => {
           </div>
         </div>
 
-        {/* Bottom Right Globe */}
         <div className="absolute -bottom-20 -right-20 w-[600px] h-[600px] pointer-events-none">
           <RedGlobe />
         </div>

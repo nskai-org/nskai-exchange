@@ -117,10 +117,6 @@ export const CertificateDownload = () => {
         {/* Scale Container - Fits the large certificate into visual space */}
         <div className="w-full overflow-hidden rounded-2xl shadow-2xl border border-neutral-800 bg-neutral-900">
           <div className="w-full relative" style={{ aspectRatio: "1.414" }}>
-            {/* 
-                 We use CSS container queries or a simple scale transform here. 
-                 For simplicity: Responsive scaling using CSS `transform` on a wrapper 
-              */}
             <div className="absolute top-0 left-0 origin-top-left transform scale-[0.3] sm:scale-[0.45] md:scale-[0.6] lg:scale-[0.8] xl:scale-[0.9]">
               <Certificate learnerName={name} />
             </div>
@@ -136,7 +132,6 @@ export const CertificateDownload = () => {
       >
         <div className="p-8 bg-white">
           {" "}
-          {/* Add padding to prevent cut-off issues if any */}
           <Certificate ref={printRef} learnerName={name} />
         </div>
       </div>
